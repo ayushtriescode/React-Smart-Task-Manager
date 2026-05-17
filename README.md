@@ -1,16 +1,34 @@
-# React + Vite
+# 🚀 Smart Task Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A premium, modern task dashboard built to practice advanced frontend development patterns using **React** and **Tailwind CSS v4**. This application moves beyond basic list functionality to focus on data persistence, optimized rendering logic, and high-end glassmorphic UI/UX design.
 
-Currently, two official plugins are available:
+🌐 **[Live Demo](https://ayushtriescode.github.io/React-Smart-Task-Manager/)**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Key Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* **Premium Glassmorphism UI:** Designed with modern aesthetics using backdrop blurs, subtle translucent borders, micro-interactions (tactile click scaling), and clean iconography via Heroicons.
+* **Data Persistence (`localStorage`):** Integrates React's `useEffect` hook with lazy state initialization to ensure your tasks survive page refreshes smoothly.
+* **Optimized Derived State Filtering:** Real-time filtering between *All*, *Active*, and *Completed* tasks calculated dynamically during rendering to prevent unnecessary re-renders.
+* **Keyboard & Context Accessibility:** Form-wrapped input allows adding tasks seamlessly with the `Enter` key. Includes custom event listeners on dropdown selectors to maintain full keyboard navigation.
+* **Responsive Desktop-to-Mobile Layout:** Built with a mobile-first architecture. Desktop users enjoy a clean hover-reveal pattern for destructive actions (Delete button), while mobile users get direct, optimized touch targets.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+* **Framework:** React (Vite)
+* **Styling:** Tailwind CSS v4
+* **Icons:** @heroicons/react
+
+---
+
+## 🚀 Getting Started
+
+To run this project locally:
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/ayushtriescode/React-Smart-Task-Manager.git](https://github.com/ayushtriescode/React-Smart-Task-Manager.git)
+   cd React-Smart-Task-Manager
